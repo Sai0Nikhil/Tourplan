@@ -1,0 +1,10 @@
+A001|D001|Nandi Hills Sunrise|1500|5|9
+A002|D001|Tech Park Heritage Tour|500|10|13
+A003|D002|Louvre Museum Tour|3000|9|12
+A004|D002|Eiffel Tower Climb|2500|14|17
+A005|D003|Sensoji Temple Visit|800|8|11
+A006|D003|Shinjuku Skyscraper View|1200|15|18
+A007|D004|Opera House Guided Walk|2000|10|12
+A008|D004|Bondi Coastal Trek|600|13|16
+A009|D005|Empire State Deck|3500|9|11
+A010|D005|Broadway Show tickets|8000|19|22

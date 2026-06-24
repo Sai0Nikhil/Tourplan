@@ -1,0 +1,5 @@
+Summer|25000
+Winter|18000
+Monsoon|6000
+Spring|22000
+Autumn|14000

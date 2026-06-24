@@ -1,0 +1,12 @@
+Bangalore|Paris|45000|10
+Paris|Tokyo|65000|12
+Tokyo|Sydney|55000|9
+Bangalore|Sydney|50000|8
+Bangalore|New York|80000|18
+New York|London|35000|7
+London|Rome|15000|3
+Rome|Cairo|20000|4
+Cairo|Dubai|18000|3
+Dubai|Bangalore|22000|4
+Bangalore|Dubai|22000|4
+Paris|London|12000|2

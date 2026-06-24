@@ -1,0 +1,10 @@
+D001|Bangalore|India|Silicon Valley of India. Garden City.|4.5
+D002|Paris|France|City of lights, Eiffel Tower.|4.8
+D003|Tokyo|Japan|Futuristic streets, historic temples.|4.7
+D004|Sydney|Australia|Famous Opera House and beaches.|4.6
+D005|New York|USA|The Big Apple, skyscrapers, Central Park.|4.7
+D006|Rome|Italy|Ancient history, Colosseum, pizza.|4.8
+D007|Cape Town|South Africa|Table Mountain and scenic coast.|4.6
+D008|London|UK|Historic landmarks, Thames, royal palaces.|4.5
+D009|Dubai|UAE|Burj Khalifa, luxury shopping, deserts.|4.7
+D010|Cairo|Egypt|Pyramids of Giza, Sphinx.|4.4
